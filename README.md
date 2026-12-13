@@ -6,7 +6,7 @@
 
 | 产品 | 研究方向 | 状态 |
 |---|---|---|
-| [AI Support Agent — Kapa.ai](ai-support-agent-kapa/README.md) | 企业技术支持、支付行业解决方案 | 产品分析与售前方案初稿 |
+| [AI Support Agent — Kapa.ai](ai-support-agent-kapa/README.md) | 企业技术支持、支付行业解决方案 | 产品分析已定稿，售前方案草稿 |
 | Onyx | 企业知识管理 | 规划 |
 | CRM Agent | 客户与销售管理 | 规划 |
 
