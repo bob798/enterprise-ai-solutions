@@ -13,10 +13,10 @@
 | 文档 | 状态 |
 |---|---|
 | [01 产品分析](01-product-analysis.md) | 已定稿 |
-| [02 售前分析](02-presales-analysis.md) | 初稿 |
+| [02 售前分析](02-presales-analysis.md) | 一页纸已整理，待客户验证 |
 | [03 支付行业售前方案](03-presales-solution.md) | 方案草稿 |
 | [04 FDE 落地验证](04-fde-delivery.md) | 待实践 |
 
-参考方法：[企业AI产品研究与交付方法](../methodology/ai-product-research.md)。
+参考方法：[企业AI产品研究与交付方法](../methodology/ai-product-research.md) · [售前分析方法论](../methodology/presales-analysis.md)。
 
 Kapa 是商业产品，本研究为独立学习与方案设计，不代表 Kapa 官方或已实现其内部架构。仅使用公开或授权资料。

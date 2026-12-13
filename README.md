@@ -12,6 +12,8 @@
 
 ## 分析方法
 
+- [企业 AI 售前分析方法论（一页纸）](methodology/presales-analysis.md)
+
 - [研究工作流与成果管理](methodology/product-research-workflow.md)
 
 - [企业 AI 产品分析方法论（一页纸）](methodology/product-analysis.md)
