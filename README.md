@@ -1,4 +1,4 @@
-# Enterprise AI Knowledge
+# Enterprise AI Solutions
 
 以企业 AI 产品为主线，研究客户需求、商业价值、售前方案、FDE 落地和工程实现，并从实践中提炼可复用的分析方法。
 
@@ -11,6 +11,8 @@
 | CRM Agent | 客户与销售管理 | 规划 |
 
 ## 分析方法
+
+- [企业 AI 产品分析方法论（一页纸）](methodology/product-analysis.md)
 
 - [企业 AI 产品研究与交付方法 v0.1](methodology/ai-product-research.md)
 - [历史研究资料](methodology/legacy/README.md)
