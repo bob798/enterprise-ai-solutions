@@ -2,6 +2,18 @@
 
 从商业价值到模型能力：面向企业 AI 与 Forward Deployed Engineering（FDE）的知识体系与实践研究。
 
+## AI 产品研究（主线）
+
+以真实企业 AI 产品为研究对象，串联产品分析、售前方案、FDE 验证和工程实践；从案例中提炼方法，而非先扩展理论目录。
+
+| 产品领域 | 研究对象 | 状态 |
+|---|---|---|
+| AI 技术支持 | [Kapa.ai](products/ai-support-agent/kapa/README.md) | 产品分析、售前方案初稿 |
+| 企业知识管理 | Onyx | 规划 |
+| CRM / 销售 | CRM Agent | 规划 |
+
+[通用产品研究与交付方法 v0.1](methodology/ai-product-research.md)
+
 ## FDE 入门课程 v0.1（推荐学习入口）
 
 [开始学习：5 章 + 1 个小实战](courses/fde-v0.1/README.md)
