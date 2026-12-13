@@ -4,6 +4,14 @@
 
 目标：理解企业技术支持智能化的商业价值、产品机制和交付条件，为独立开源实现及支付场景验证提供依据。
 
+## 产品分析全景图
+
+![Kapa 产品分析思维导图](assets/product-analysis.png)
+
+[产品分析正文](01-product-analysis.md) · [思维导图文本版](assets/product-analysis-mindmap.md)
+
+## 研究成果
+
 | 文档 | 状态 |
 |---|---|
 | [01 产品分析](01-product-analysis.md) | 初稿 |
