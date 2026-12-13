@@ -1,44 +1,20 @@
 # Enterprise AI Knowledge
 
-从商业价值到模型能力：面向企业 AI 与 Forward Deployed Engineering（FDE）的知识体系与实践研究。
+以企业 AI 产品为主线，研究客户需求、商业价值、售前方案、FDE 落地和工程实现，并从实践中提炼可复用的分析方法。
 
-## AI 产品研究（主线）
+## 产品研究
 
-以真实企业 AI 产品为研究对象，串联产品分析、售前方案、FDE 验证和工程实践；从案例中提炼方法，而非先扩展理论目录。
-
-| 产品领域 | 研究对象 | 状态 |
+| 产品 | 研究方向 | 状态 |
 |---|---|---|
-| AI 技术支持 | [Kapa.ai](products/ai-support-agent/kapa/README.md) | 产品分析、售前方案初稿 |
-| 企业知识管理 | Onyx | 规划 |
-| CRM / 销售 | CRM Agent | 规划 |
+| [AI Support Agent — Kapa.ai](ai-support-agent-kapa/README.md) | 企业技术支持、支付行业解决方案 | 产品分析与售前方案初稿 |
+| Onyx | 企业知识管理 | 规划 |
+| CRM Agent | 客户与销售管理 | 规划 |
 
-[通用产品研究与交付方法 v0.1](methodology/ai-product-research.md)
+## 分析方法
 
-## FDE 入门课程 v0.1（推荐学习入口）
+- [企业 AI 产品研究与交付方法 v0.1](methodology/ai-product-research.md)
+- [历史研究资料](methodology/legacy/README.md)
 
-[开始学习：5 章 + 1 个小实战](courses/fde-v0.1/README.md)
+产品优先，方法后置；区分公开事实、设计假设与实测结果。仅使用公开或授权数据，不发布客户敏感信息。
 
-面向具备基础编程能力的学习者，每章一个问题、一页讲清、一个练习、一个 checklist。以客服问答 Agent 跑通目标、方案、评测和交付。多案例、职业路径、面试及深度架构留待 v0.2。
-
-## 进阶知识地图（研究资料，非 v0.1 必修）
-
-| 模块 | 目标 |
-|---|---|
-| [01 商业分析](01-business-analysis/01-value-chain.md) | 行业洞察、价值链、业务瓶颈与 AI 机会 |
-| [02 方案设计](02-solution-design/01-agent-architecture.md) | 从商业目标推导端到端方案 |
-| 03 AI 生产交付 | PoC、试点、生产验收 |
-| 04 数据闭环 | 评测、失败归因、训练数据 |
-| 05 模型工程 | 推理、后训练与实验验证 |
-| 06 跨团队协作 | 技术决策与资源对齐 |
-
-01 商业分析与 02 方案设计已建立初始知识模块，其余模块为规划。每个知识模块采用一页纸形式，独立记录案例与实验；区分假设、设计和实测结果。
-
-## 进阶课程与实验（v0.2 候选）
-
-- [从业务目标到 Agent 架构设计](02-solution-design/course-agent-design.md)：销售助手案例、Runtime 选型及对照实验。
-
-## 公开文章
-
-[FDE 个人博客](https://bob798.github.io/) · [ToB AI 内容素材库](https://github.com/bob798/tob-ai-content)
-
-仅使用公开或经授权数据，不发布客户敏感信息。
+[Issue 维护说明](ISSUE_MAINTENANCE.md)

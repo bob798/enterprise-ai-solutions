@@ -21,6 +21,6 @@
 第一轮产品分析约30分钟，售前大纲约60分钟。遇到具体问题再学习理论。未验证的观点标记为假设，第三方结果不等于自身成果。
 
 ## 案例
-- [Kapa AI技术支持研究](../products/ai-support-agent/kapa/README.md)
+- [Kapa AI技术支持研究](../ai-support-agent-kapa/README.md)
 
 每完成一个案例再修订本方法，不以知识目录完整性为目标。
