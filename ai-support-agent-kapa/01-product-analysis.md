@@ -93,3 +93,7 @@
 - [定价](https://www.kapa.ai/pricing)
 
 研究局限：基于公开资料及业务经验归纳，客户痛点、采购条件与价值机制仍需客户访谈、产品实测及对照实验验证。未宣称自主产品已经上线或产生业务收益。
+
+## 思维导图
+
+[产品分析思维导图（Mermaid 文本转录）](assets/product-analysis-mindmap.md) · [素材目录](assets/README.md)
