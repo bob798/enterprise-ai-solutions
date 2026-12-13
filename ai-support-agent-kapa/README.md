@@ -8,6 +8,10 @@
 
 [产品分析正文](01-product-analysis.md) · [产品分析思维导图（Markdown）](assets/product-analysis-mindmap.md)
 
+## 竞品与技术参考
+
+[竞品清单（国内商业产品、开源项目及技术示例）](competitors.md)
+
 ## 研究成果
 
 | 文档 | 状态 |
